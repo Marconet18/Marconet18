@@ -1,6 +1,8 @@
 # Marco Antonio Pinto Paes Fortes Neto
 
-A computer science student who dreams of becoming a full time game developer!
+![Patinhos nadando](patos_nadando.gif)
+
+A computer science student who dreams of becoming a fullstack devloper in the future!
 
 ## What I know:
 
