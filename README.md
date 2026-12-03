@@ -6,13 +6,6 @@ A computer science student who dreams of becoming a fullstack devloper in the fu
 
 ## What I know:
 
-<table>
-  <tr>
-    <td align="center" width="30%">
-      <img src="URL_DA_SUA_IMAGEM" width="200" alt="Avatar"/>
-    </td>
-    <td>
-
 ### Programming languages:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -33,8 +26,6 @@ A computer science student who dreams of becoming a fullstack devloper in the fu
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
   </tr>
 </table>
-
-## Let's chat!
 
 <!-- Adicione aqui seus contatos, por exemplo: -->
 <!-- [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](SEU_LINK) -->
